@@ -1,0 +1,13 @@
+
+name: threads_production_clone
+description: Production ready Threads style app
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
